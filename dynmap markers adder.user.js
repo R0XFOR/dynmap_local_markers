@@ -206,27 +206,27 @@
         }),
 
         cu_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Cu_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Cu_dunno.png",
             iconSize: [24, 24],
         }),
 
         sn_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Sn_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Sn_dunno.png",
             iconSize: [24, 24],
         }),
 
         zn_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Zn_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Zn_dunno.png",
             iconSize: [24, 24],
         }),
 
         bi_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Bs_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Bs_dunno.png",
             iconSize: [24, 24],
         }),
 
         fe_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Fe_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Fe_dunno.png",
             iconSize: [24, 24],
         }),
 
@@ -236,37 +236,37 @@
         }),
 
         pt_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Pt_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Pt_dunno.png",
             iconSize: [24, 24],
         }),
 
         au_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Au_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Au_dunno.png",
             iconSize: [24, 24],
         }),
 
         ag_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Ag_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Ag_dunno.png",
             iconSize: [24, 24],
         }),
 
         pb_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Pb_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Pb_dunno.png",
             iconSize: [24, 24],
         }),
 
         ni_d: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/Ni_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/Ni_dunno.png",
             iconSize: [24, 24],
         }),
 
         ore: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/ore_dunno.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/ore_dunno.png",
             iconSize: [24, 24],
         }),
 
         other: L.icon({
-            iconUrl: "https://raw.githubusercontent.com/R0XFOR/Sctipts/refs/heads/main/assets/ores/other.png",
+            iconUrl: "https://raw.githubusercontent.com/R0XFOR/dynmap_local_markers/refs/heads/main/assets/ores/other.png",
             iconSize: [24, 24],
         }),
 
